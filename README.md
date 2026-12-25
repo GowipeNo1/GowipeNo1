@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/horizon-dark.svg">
-  <img src="assets/horizon-light.svg" width="100%" alt="Prabhakaran S | Applied AI Engineer and co-founder at Eldrion | Chennai, India">
+  <img src="assets/horizon-light.svg" width="100%" alt="Prabhakaran S | Applied AI Engineer at Eldrion | Chennai, India">
 </picture>
 
 I build AI tools that show their evidence. In **Praxis**, every rule has to match its source word for word. In **Pulse**, AI reads work orders and ordinary code calculates every rupee.
